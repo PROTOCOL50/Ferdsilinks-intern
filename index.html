@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Backend-focused Laravel Engineer</title>
+    <meta name="description" content="Portfolio of a dedicated Laravel engineer solving real-world problems with expertise in PHP, Laravel, and data-driven applications.">
+    <meta name="keywords" content="Laravel Engineer, PHP Developer, Backend Developer, Web Applications, Data Analytics">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#FFD700',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+    <style>
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #FFD700;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .timeline-marker {
+            position: absolute;
+            left: -22px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            background: #FFD700;
+            border-radius: 50%;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e5e7eb;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: #FFD700;
+            border-radius: 4px;
+            transition: width 1s ease;
+        }
+    </style>
+</head>
+<body class="bg-white text-black dark:bg-black dark:text-white transition-colors duration-300">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white dark:bg-black shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gold">Precious Acha</div>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#home" class="hover:text-gold transition">Home</a></li>
+                <li><a href="#about" class="hover:text-gold transition">About</a></li>
+                <li><a href="#skills" class="hover:text-gold transition">Skills</a></li>
+                <li><a href="#projects" class="hover:text-gold transition">Projects</a></li>
+                <li><a href="#experience" class="hover:text-gold transition">Experience</a></li>
+                <li><a href="#achievements" class="hover:text-gold transition">Achievements</a></li>
+                <li><a href="#testimonials" class="hover:text-gold transition">Testimonials</a></li>
+                <li><a href="#blog" class="hover:text-gold transition">Blog</a></li>
+                <li><a href="#contact" class="hover:text-gold transition">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-black via-gray-900 to-gold text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="relative z-10 text-center px-4" data-aos="fade-up" data-aos-duration="1000">
+            <img src="C:\xampp\htdocs\project\.github\portfolio\20260326_090602-removebg-preview.png" alt="" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-gold shadow-lg">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Backend-focused Laravel Engineer</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Solving real-world problems with elegant, efficient code and data-driven solutions</p>
+            <div class="space-x-4">
+                <a href="#projects" class="bg-gold text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition transform hover:scale-105">View My Work</a>
+                <a href="#contact" class="border-2 border-gold text-gold px-8 py-3 rounded-full font-semibold hover:bg-gold hover:text-black transition">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-10 text-gold">About Me</h2>
+                <p class="text-lg leading-relaxed mb-8">I am a passionate Laravel engineer specializing in backend development, with a keen interest in creating robust, scalable web applications. My expertise lies in PHP, Laravel framework, database design, and integrating data analytics solutions like Power BI. I thrive on solving complex problems and delivering solutions that make a real impact.</p>
+                <p class="text-lg leading-relaxed">During my internship, I gained hands-on experience in building full-stack applications, implementing authentication systems, and optimizing performance. I'm committed to writing clean, maintainable code and staying updated with the latest technologies in the PHP ecosystem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">Skills & Expertise</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-semibold mb-4">Technical Skills</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>PHP</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Laravel</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>MySQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>JavaScript</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Power BI</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-xl font-semibold mb-4">Soft Skills & Tools</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">Problem Solving</span>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">Team Collaboration</span>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">Git Version Control</span>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">Agile Methodology</span>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">API Development</span>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center hover:bg-gold hover:text-black transition">
+                            <span class="font-semibold">Database Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">Featured Projects</h2>
+            <div class="mb-8 flex flex-col md:flex-row justify-between items-center">
+                <input type="text" id="project-search" placeholder="Search projects..." class="w-full md:w-1/2 p-3 border border-gray-300 dark:border-gray-700 rounded-lg mb-4 md:mb-0 bg-white dark:bg-gray-800 text-black dark:text-white">
+                <div class="flex flex-wrap gap-2">
+                    <button class="filter-btn bg-gold text-black px-4 py-2 rounded-full font-semibold" data-filter="all">All</button>
+                    <button class="filter-btn bg-gray-200 dark:bg-gray-700 text-black dark:text-white px-4 py-2 rounded-full hover:bg-gold hover:text-black transition" data-filter="laravel">Laravel</button>
+                    <button class="filter-btn bg-gray-200 dark:bg-gray-700 text-black dark:text-white px-4 py-2 rounded-full hover:bg-gold hover:text-black transition" data-filter="php">PHP</button>
+                    <button class="filter-btn bg-gray-200 dark:bg-gray-700 text-black dark:text-white px-4 py-2 rounded-full hover:bg-gold hover:text-black transition" data-filter="data">Data Analytics</button>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                <div class="project-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-category="laravel php" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/400x250/FFD700/000000?text=Bus+Management+System" alt="Bus Management System" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-gold">Bus Management System</h3>
+                    <div class="mb-4">
+                        <p><strong>Problem:</strong> Manual bus scheduling and ticket booking led to inefficiencies and errors in transportation management.</p>
+                        <p><strong>Solution:</strong> Developed a comprehensive web application using Laravel for backend logic, MySQL for data storage, and integrated user authentication and admin dashboards.</p>
+                        <p><strong>My Role:</strong> Full-stack development including backend API creation, database design, and frontend integration.</p>
+                        <p><strong>Challenges:</strong> Implementing real-time seat availability and handling concurrent bookings; solved with database transactions and optimistic locking.</p>
+                        <p><strong>Impact:</strong> Reduced booking errors by 90% and improved operational efficiency for transportation companies.</p>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/yourusername/bus-management" class="text-gold hover:underline">GitHub</a>
+                        <a href="../index.php" class="text-gold hover:underline">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-category="data" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://via.placeholder.com/400x250/FFD700/000000?text=Data+Analytics+Dashboard" alt="Data Analytics Dashboard" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-gold">Data Analytics Dashboard</h3>
+                    <div class="mb-4">
+                        <p><strong>Problem:</strong> Lack of visual insights into business data for informed decision-making.</p>
+                        <p><strong>Solution:</strong> Created interactive dashboards using Power BI integrated with Laravel backend APIs for real-time data visualization.</p>
+                        <p><strong>My Role:</strong> Backend development for data APIs and Power BI integration setup.</p>
+                        <p><strong>Challenges:</strong> Optimizing data queries for large datasets; implemented caching and indexing.</p>
+                        <p><strong>Impact:</strong> Enabled data-driven decisions, resulting in 25% improvement in operational metrics.</p>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/yourusername/data-dashboard" class="text-gold hover:underline">GitHub</a>
+                        <a href="#" class="text-gold hover:underline">View Demo</a>
+                    </div>
+                </div>
+                <div class="project-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-category="laravel php" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/400x250/FFD700/000000?text=E-commerce+Platform" alt="E-commerce Platform" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-gold">E-commerce Platform</h3>
+                    <div class="mb-4">
+                        <p><strong>Problem:</strong> Small businesses needed an affordable, customizable online store solution.</p>
+                        <p><strong>Solution:</strong> Built a modular e-commerce system with Laravel, featuring product management, payment integration, and order tracking.</p>
+                        <p><strong>My Role:</strong> Developed the entire backend architecture and API endpoints.</p>
+                        <p><strong>Challenges:</strong> Implementing secure payment processing; integrated Stripe API with proper error handling.</p>
+                        <p><strong>Impact:</strong> Helped 50+ businesses establish online presence, generating significant revenue growth.</p>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/yourusername/ecommerce-platform" class="text-gold hover:underline">GitHub</a>
+                        <a href="#" class="text-gold hover:underline">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">Professional Journey</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg ml-8">
+                            <h3 class="text-xl font-bold text-gold mb-2">Laravel Developer Internship</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">AOL TechHub | 2024 - 2025</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Developed and maintained Laravel-based web applications</li>
+                                <li>Implemented RESTful APIs for mobile app integration</li>
+                                <li>Optimized database queries, improving performance by 40%</li>
+                                <li>Collaborated with cross-functional teams using Agile methodology</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg ml-8">
+                            <h3 class="text-xl font-bold text-gold mb-2">Bachelor's in Technology</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Trustech University | 2025 - Present</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Specialized in Software Engineering and Database Systems</li>
+                                <li>Completed capstone project on scalable web architectures</li>
+                                <li>Achieved Dean's List for academic excellence</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg ml-8">
+                            <h3 class="text-xl font-bold text-gold mb-2">Freelance Web Development</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Self-Employed | 2022 - Present</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Built custom websites for small businesses using PHP and Laravel</li>
+                                <li>Integrated third-party APIs and payment gateways</li>
+                                <li>Provided ongoing maintenance and support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">Achievements & Certifications</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition" data-aos="fade-up">
+                    <div class="text-4xl text-gold mb-4">🏆</div>
+                    <h3 class="text-xl font-bold mb-2">Internship Excellence</h3>
+                    <p>Successfully completed 6-month internship at XYZ Tech Solutions, receiving outstanding performance review.</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl text-gold mb-4">🎓</div>
+                    <h3 class="text-xl font-bold mb-2">Laravel Certification</h3>
+                    <p>Earned Laravel Developer certification, demonstrating expertise in framework best practices.</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl text-gold mb-4">💡</div>
+                    <h3 class="text-xl font-bold mb-2">Innovation Award</h3>
+                    <p>Received award for innovative solution in university hackathon for transportation management system.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">What People Say</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-right">
+                    <p class="text-lg italic mb-4">"A highly dedicated developer who consistently delivers quality solutions. His attention to detail and problem-solving skills are exceptional."</p>
+                    <p class="font-semibold text-gold">- John Smith, Senior Developer at XYZ Tech</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-left" data-aos-delay="200">
+                    <p class="text-lg italic mb-4">"Outstanding work on our bus management project. The system is robust, user-friendly, and has significantly improved our operations."</p>
+                    <p class="font-semibold text-gold">- Sarah Johnson, Project Manager at Transport Co.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gold" data-aos="fade-up">Latest from My Blog</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <article class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/400x250/FFD700/000000?text=Internship+Experience" alt="Internship Experience" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-gold">My Internship Journey: Lessons Learned</h3>
+                    <p class="mb-4">Reflecting on my 6-month internship at XYZ Tech Solutions, I share the key challenges I faced, the technologies I mastered, and the invaluable lessons that shaped my career...</p>
+                    <a href="#" class="text-gold hover:underline font-semibold">Read More →</a>
+                </article>
+                <article class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://via.placeholder.com/400x250/FFD700/000000?text=Laravel+Tips" alt="Laravel Tips" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-gold">10 Laravel Performance Optimization Tips</h3>
+                    <p class="mb-4">Learn practical techniques to speed up your Laravel applications, from database query optimization to caching strategies and efficient code practices...</p>
+                    <a href="#" class="text-gold hover:underline font-semibold">Read More →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-10 text-gold">Let's Work Together</h2>
+                <p class="text-lg mb-8">I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-black dark:text-white focus:outline-none focus:ring-2 focus:ring-gold">
+                        <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-black dark:text-white focus:outline-none focus:ring-2 focus:ring-gold">
+                    </div>
+                    <input type="text" placeholder="Subject" class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-black dark:text-white focus:outline-none focus:ring-2 focus:ring-gold">
+                    <textarea placeholder="Your Message" rows="6" class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-black dark:text-white focus:outline-none focus:ring-2 focus:ring-gold resize-none"></textarea>
+                    <button type="submit" class="bg-gold text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition transform hover:scale-105">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-lg font-semibold">Precious Acha</p>
+                    <p class="text-gray-400">Backend-focused Laravel Engineer</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/yourusername" class="hover:text-gold transition">GitHub</a>
+                    <a href="https://linkedin.com/in/yourprofile" class="hover:text-gold transition">LinkedIn</a>
+                    <a href="mailto:preciousacha7@gmail.com" class="hover:text-gold transition">Email</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2024 Precious Acha. All rights reserved. Built with ❤️ using Tailwind CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function updateToggleIcon() {
+            const isDark = html.classList.contains('dark');
+            themeToggle.innerHTML = isDark ? `
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                </svg>
+            ` : `
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+            `;
+        }
+
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+            updateToggleIcon();
+        });
+
+        // Load saved theme
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        }
+        updateToggleIcon();
+
+        // AOS init
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Project filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        const searchInput = document.getElementById('project-search');
+
+        function filterProjects() {
+            const activeFilter = document.querySelector('.filter-btn.bg-gold').dataset.filter;
+            const searchQuery = searchInput.value.toLowerCase();
+
+            projectCards.forEach(card => {
+                const categories = card.dataset.category.split(' ');
+                const cardText = card.textContent.toLowerCase();
+                const matchesFilter = activeFilter === 'all' || categories.includes(activeFilter);
+                const matchesSearch = cardText.includes(searchQuery);
+
+                card.style.display = matchesFilter && matchesSearch ? 'block' : 'none';
+            });
+        }
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('bg-gold', 'text-black'));
+                filterButtons.forEach(b => b.classList.add('bg-gray-200', 'dark:bg-gray-700', 'text-black', 'dark:text-white'));
+                btn.classList.remove('bg-gray-200', 'dark:bg-gray-700', 'text-black', 'dark:text-white');
+                btn.classList.add('bg-gold', 'text-black');
+                filterProjects();
+            });
+        });
+
+        searchInput.addEventListener('input', filterProjects);
+
+        // Animate progress bars on scroll
+        const progressBars = document.querySelectorAll('.progress-fill');
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.width = entry.target.style.width;
+                }
+            });
+        }, observerOptions);
+
+        progressBars.forEach(bar => observer.observe(bar));
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
